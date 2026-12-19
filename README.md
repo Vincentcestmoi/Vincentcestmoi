@@ -1,12 +1,35 @@
-### Hi there 👋
+# BRUNEAU Vincent
 
-I'm Vincent from France, and I mainly code little games or projects with my friends.
-Most of them are public, so feel free to see or play them.
+**Optimisation & IA** · CMI OSIA parcours Optimisation (Master ROAD) · Université de Bordeaux
 
-<p align="center">
-  <a>
-    <img height=175 align="center" src="https://github-readme-stats.vercel.app/api?username=Vincentcestmoi&include_all_commits=true&locale=fr&show_icons=true&theme=merko&count_private=true%22%20alt=%22Github%20Stats" />
-    <img height=175 align="center" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Vincentcestmoi&langs_count=20&locale=fr&theme=merko&hide_border=false&langs_count=10&show_icons=true&layout=compact&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="Github Languages" />
+---
+
+`01` **Profil**
+
+`02` **Outils**
+
+- `Optimisation & IA` scikit-learn, NumPy, Gurobi, HiGHS
+- `Langages` Python, C, C++, Java
+- `Systèmes & outils` Linux, Git, LaTeX
+
+`03` **Activité**
+
+<p>
+  <a href="https://github.com/vincentcestmoi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vincentcestmoi&show_icons=true&include_all_commits=true&count_private=true&locale=fr&hide_border=true&border_radius=0&bg_color=0d1117&title_color=f2f2f2&text_color=9a9a9a&icon_color=e8402a&hide_rank=true">
+      <img alt="Statistiques GitHub" src="https://github-readme-stats.vercel.app/api?username=vincentcestmoi&show_icons=true&include_all_commits=true&count_private=true&locale=fr&hide_border=true&border_radius=0&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=e8402a&hide_rank=true">
+    </picture>
   </a>
-
+  <a href="https://github.com/vincentcestmoi?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentcestmoi&layout=compact&langs_count=8&locale=fr&hide_border=true&border_radius=0&bg_color=0d1117&title_color=f2f2f2&text_color=9a9a9a">
+      <img alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentcestmoi&layout=compact&langs_count=8&locale=fr&hide_border=true&border_radius=0&bg_color=ffffff&title_color=111111&text_color=555555">
+    </picture>
+  </a>
 </p>
+
+`04` **Contact**
+
+[LinkedIn](https://www.linkedin.com/in/vincent-wl-bruneau/) · Bordeaux, France
+
